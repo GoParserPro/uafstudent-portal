@@ -1,0 +1,6 @@
+{
+  "name": "uafstudentcare",
+  "description": "uafstudentcare - A comprehensive patient and doctor healthcare coordination suite featuring offline persistence, appointments, treatment history, billing, and prescription tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
